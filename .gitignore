@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+# Editor settings
+.vscode/
+
+# Local test scripts
+/test_connection.py
+/test_empty_tasks.py
+
+# Local development documents
+/dos/
+/个人任务管理系统LH.html
+/个人任务管理系统LH_files/
+
+# Logs and backups
+*.log
+*.bak
+*.dump
+*.sql.gz
