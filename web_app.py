@@ -2,8 +2,11 @@ import os
 import mariadb
 from flask import Flask, render_template,request,redirect,url_for
 from database import get_tasks,add_tasks,toggle_task_status,update_tasks,delete_tasks
+from flask_wtf.csrf import CSRFProtect
 
 app = Flask(__name__)
+app.config["SECRET_KEY"] = os.environ["MYTASK_SECRET_KEY"]
+CSRFProtect(app)
 
 def get_connection():
      """连接 MariaDB 数据库。"""

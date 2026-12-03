@@ -8,6 +8,7 @@
     <h1>MyTask タスク管理システム</h1>
     <h2>新しいタスクを追加</h2>
     <form action="{{ url_for('add_task') }}" method = "POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
         <input type="text" name = "title"
         placeholder="タスク名を入力"
         maxlength="100" required>
@@ -30,6 +31,7 @@
                         未完了
                     {% endif %}
                     <form action="{{url_for('toggle_task',task_id=task[0] )}}"method="POST">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
                         {% if task[2] == 1 %}
                             <button type = "submit">未完了に戻す</button>
                         {% else %}
@@ -37,6 +39,7 @@
                         {% endif %}
                     </form>
                     <form action="{{url_for('edit_task',task_id = task[0])}}"method = "POST">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
                         <input type = "text"
                                name = "title"
                                value="{{task[1]}}"
@@ -44,8 +47,9 @@
                                required>
                         <button type="submit">更新</button>
                     </form>
-                    <form action="{{url_for('delete_task',task_id = task[0])}}"method = "POST" 
+                    <form action="{{url_for('delete_task',task_id = task[0])}}"method = "POST"                         
                         onsubmit = "return confirm('このタスクを削除してもよろしいですか？');">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
                         <button type = "submit">削除</button>
                     </form>
                 </li>
