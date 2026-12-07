@@ -1,0 +1,115 @@
+/* ページ全体 */
+body {
+    font-family: Arial, "Meiryo", sans-serif;
+    background-color: #f1f5f9;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* メインコンテナ */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* メインタイトル */
+h1 {
+    background-color: #24496c;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+/* セクションタイトル */
+h2 {
+    color: #24496c;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* テキスト入力欄 */
+input[type="text"] {
+    padding: 10px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 250px;
+    max-width: 100%;
+    box-sizing: border-box;
+    
+}
+
+/* ボタンの基本スタイル */
+button {
+    background-color: #24496c;
+    color: #ffffff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* ボタンのホバー効果 */
+button:hover {
+    background-color: #1a3652;
+}
+
+/* 削除ボタン */
+.delete-button {
+    background-color: #dc2626;
+}
+
+/* 削除ボタンのホバー効果 */
+.delete-button:hover {
+    background-color: #b91c1c;
+}
+
+/* タスク一覧 */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* タスクカード */
+li {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+/* タスクカード内のフォーム */
+li form {
+    margin-top: 15px;
+}
+
+/* 完了ステータス */
+.status-completed {
+    color: #15803d;
+    background-color: #dcfce7;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+/* 未完了ステータス */
+.status-pending {
+    color: #a16207;
+    background-color: #fef3c7;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+/* エラーメッセージ */
+.error-message {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #fca5a5;
+}
