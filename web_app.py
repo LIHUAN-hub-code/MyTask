@@ -4,6 +4,13 @@ from flask import Flask, render_template,request,redirect,url_for
 from database import get_tasks,add_tasks,toggle_task_status,update_tasks,delete_tasks
 from flask_wtf.csrf import CSRFProtect
 
+# 必要な環境変数の確認
+for env_name in ["MYTASK_DB_PASSWORD", "MYTASK_SECRET_KEY"]:
+    if not os.getenv(env_name):
+        raise RuntimeError(
+            f"環境変数 {env_name} が設定されていません。"
+        ) 
+    
 app = Flask(__name__)
 app.config["SECRET_KEY"] = os.environ["MYTASK_SECRET_KEY"]
 CSRFProtect(app)
